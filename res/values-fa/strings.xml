@@ -94,7 +94,7 @@
     <string name="remove_contact" msgid="6934983445723096759">"<xliff:g id="CONTACT_NAME">%1$s</xliff:g> از شماره‌های تماس‌ اضطراری حذف شود؟"</string>
     <string name="remove_contact_icon_text" msgid="4576641386490101363">"حذف شماره تماس اضطراری"</string>
     <string name="fail_add_contact" msgid="6511490846952942291">"اطلاعات تماس درست خوانده نمی‌شوند"</string>
-    <string name="remove" msgid="1243949503772376064">"حذف"</string>
+    <string name="remove" msgid="1243949503772376064">"برداشتن"</string>
     <string name="cancel" msgid="7401575239009060939">"لغو"</string>
     <string name="ok" msgid="163967937451981024">"تأیید"</string>
     <string name="phone_type_and_phone_number" msgid="5034188169563878371">"<xliff:g id="PHONE_TYPE">%1$s</xliff:g> • <xliff:g id="PHONE_NUMBER">%2$s</xliff:g>"</string>
@@ -106,7 +106,7 @@
     <string name="emergency_info_footer" msgid="8751758742506410146">"افزودن اطلاعات پزشکی و شماره‌های تماس اضطراری می‌تواند به اولین افرادی که در شرایط اضطراری در صحنه حاضر می‌شوند کمک کنند.\n \nهر کسی می‌تواند این اطلاعات را از صفحه قفل بخواند و بدون باز کردن قفل تلفن و فقط با ضربه زدن روی نام مخاطبین شما با آن‌ها تماس بگیرد."</string>
     <string name="settings_suggestion_title" msgid="2503369576806243476">"افزودن اطلاعات اضطراری"</string>
     <string name="settings_suggestion_body" msgid="5559349261345837716">"بگذارید اولین پاسخ‌دهندگان، اطلاعات شما را ببینند"</string>
-    <string name="user_image_take_photo" msgid="2779924488370750102">"عکس گرفتن"</string>
+    <string name="user_image_take_photo" msgid="2779924488370750102">"گرفتن عکس"</string>
     <string name="user_image_choose_photo" msgid="2442095378052415700">"انتخاب تصویر"</string>
     <string name="user_image_photo_selector" msgid="8941966433899876760">"انتخاب عکس"</string>
     <string name="user_nickname" msgid="7956055372443961161">"نام مستعار"</string>
